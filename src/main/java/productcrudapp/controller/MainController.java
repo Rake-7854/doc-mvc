@@ -31,6 +31,7 @@ public class MainController {
 	@RequestMapping("/add-product")
 	public String addProduct(Model m) {
 		m.addAttribute("title", "Add Product"); // this is dynamic content for my jsp title
+		System.out.println("Hi Rakesh Kumar Maharana");
 		return "add_product_form";
 	}
 
